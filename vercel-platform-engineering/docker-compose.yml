@@ -1,0 +1,9 @@
+services:
+  enterprise-platform:
+    build: .
+    image: vercel-platform-engineering:latest
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.production
+    restart: unless-stopped

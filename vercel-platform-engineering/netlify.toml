@@ -1,0 +1,12 @@
+[build]
+command = "npm run build"
+publish = ".next"
+
+[[plugins]]
+package = "@netlify/plugin-nextjs"
+
+[context.production.environment]
+NEXT_PUBLIC_ENVIRONMENT = "production"
+
+[context.branch-deploy.environment]
+NEXT_PUBLIC_ENVIRONMENT = "staging"

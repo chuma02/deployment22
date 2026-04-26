@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+.github
+coverage
+screenshots
+README.md
+DEPLOYMENT-INSIGHTS.md

@@ -1,0 +1,38 @@
+:root {
+  --bg: #f6f8fc;
+  --text: #182033;
+  --panel: #ffffff;
+  --accent: #005fcc;
+  --ok: #0a7a36;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at 20% 10%, #e8f0ff 0%, var(--bg) 45%);
+  color: var(--text);
+}
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgba(24, 32, 51, 0.08);
+  margin-top: 1rem;
+}
+
+code {
+  background: #eef2fb;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+}

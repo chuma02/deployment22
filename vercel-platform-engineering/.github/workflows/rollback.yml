@@ -1,0 +1,20 @@
+name: Rollback Production
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_deployment_id:
+        description: "Vercel deployment ID to promote"
+        required: true
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Promote previous stable deployment
+        run: |
+          npx vercel promote ${{ github.event.inputs.target_deployment_id }} --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Verify rollback health
+        run: curl -f "${{ secrets.PRODUCTION_HEALTHCHECK_URL }}"

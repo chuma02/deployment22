@@ -1,0 +1,13 @@
+service: vercel-platform-engineering
+slos:
+  - name: availability
+    description: "Monthly availability objective"
+    target: 99.95
+    measurement: "successful_requests / total_requests"
+  - name: p95_latency
+    description: "95th percentile response latency"
+    target: 0.8
+    unit: seconds
+  - name: change_failure_rate
+    description: "Fraction of deployments causing incidents"
+    target: 0.10
